@@ -4,7 +4,7 @@
 
 \## Project Overview
 
-This project analyses the Sample Superstore dataset using Microsoft Excel to understand sales performance, profitability, customer behavior, and business trends.
+This project analyses the Sample Superstore dataset using Microsoft Excel to understand sales performance, profitability, customer behavior, and business trends. 
 
 
 
