@@ -69,3 +69,8 @@ This project analyses the Sample Superstore dataset using Microsoft Excel to und
 Created an Excel sales performance dashboard and documented business insights and recommendations to support better business decisions.
 
 
+## Dashboard Preview
+
+![Superstore Sales Dashboard](Superstore_Dashboard.png)
+
+
