@@ -66,5 +66,6 @@ This project analyses the Sample Superstore dataset using Microsoft Excel to und
 
 \## Project Outcome
 
-Created an interactive-style sales performance dashboard and documented business insights and recommendations to support better business decisions.
+Created an Excel sales performance dashboard and documented business insights and recommendations to support better business decisions.
+
 
